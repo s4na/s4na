@@ -1,5 +1,6 @@
 active
 
+* https://github.com/s4na/kifu
 * https://github.com/s4na/ldcron
 * https://github.com/s4na/chrome-pr-comment-jumper
 * https://github.com/s4na/gh-patch
