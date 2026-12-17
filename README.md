@@ -14,6 +14,7 @@ active
 * https://github.com/s4na/zenbun
 * https://github.com/s4na/j2l
 * https://github.com/s4na/skills
+* https://github.com/s4na/worktree-cleaner
 
 fork
 
