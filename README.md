@@ -12,7 +12,7 @@ active
 * https://github.com/s4na/sukashi
 * https://github.com/s4na/henni
 * https://github.com/s4na/zenbun
-* https://github.com/s4na/japanese2lean
+* https://github.com/s4na/j2l
 * https://github.com/s4na/skills
 
 fork
